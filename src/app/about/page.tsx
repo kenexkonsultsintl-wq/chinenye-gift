@@ -7,7 +7,7 @@ import { site } from "@/lib/site";
 import SystemDiagram from "@/components/SystemDiagram";
 
 export const metadata: Metadata = {
-  title: "About Chinenye Gift | Founder Story & Professional Journey",
+  title: "About Chinenye Gift Ekene | Founder Story & Professional Journey",
   description:
     "Explore the journey of Chinenye Gift Ekene Chukwuocha, from sales and business development to recruitment, workforce strategy and business growth.",
 };
@@ -50,7 +50,7 @@ function Chapter({
   children: ReactNode;
 }) {
   return (
-    <section className={tint ? "bg-mist/60" : ""}>
+    <section className={tint ? "bg-flame/10" : ""}>
       <div className={`${wrap} grid gap-6 py-16 md:grid-cols-[0.9fr_1.1fr] md:gap-16 md:py-20`}>
         <h2 className="text-3xl sm:text-4xl md:sticky md:top-24 md:self-start">{title}</h2>
         <div className="max-w-[60ch] space-y-5 text-lg">{children}</div>
@@ -70,7 +70,7 @@ function Photo({
   ratio?: string;
 }) {
   return (
-    <div className={`${ratio} relative overflow-hidden rounded-2xl bg-mist`}>
+    <div className={`${ratio} relative overflow-hidden rounded-2xl bg-flame/15`}>
       <Image src={src} alt={alt} fill sizes="(min-width: 768px) 560px, 100vw" className="object-cover" />
     </div>
   );
@@ -80,6 +80,7 @@ export default function AboutPage() {
   return (
     <>
       {/* Hero */}
+      <div className="bg-flame/10">
       <section className={`${wrap} grid items-center gap-12 py-14 lg:grid-cols-[1.15fr_0.85fr] lg:py-20`}>
         <div>
           <h1 className="text-[clamp(2.25rem,4.8vw,4rem)]">
@@ -99,6 +100,7 @@ export default function AboutPage() {
         </div>
         <ArchPortrait src="/images/about-hero.jpg" alt="Portrait of Chinenye Gift Ekene Chukwuocha" />
       </section>
+      </div>
 
       <Chapter title="Sales taught me how businesses grow." tint>
         <p>
@@ -110,7 +112,7 @@ export default function AboutPage() {
           visibility. It requires customers, relationships, trust and consistent execution.
         </p>
         {showEarlyPhoto && (
-          <Photo src="/images/about-early.jpg" alt="Chinenye Gift early in her career" />
+          <Photo src="/images/about-early.jpg" alt="Chinenye Gift Ekene early in her career" />
         )}
       </Chapter>
 
@@ -200,7 +202,7 @@ export default function AboutPage() {
           One of my current priorities is helping Kenex become a more structured, founder-independent organisation, one where capable teams can implement work while I focus on direction, strategy, management and growth.
         </p>
         <p>
-          This has also inspired me to build Chinenye Gift as an independent personal brand: a space for my ideas,
+          This has also inspired me to build Chinenye Gift Ekene as an independent personal brand: a space for my ideas,
           experience, lessons, resources and conversations beyond a single company.
         </p>
       </Chapter>
@@ -218,14 +220,14 @@ export default function AboutPage() {
       </section>
 
       {/* Journey */}
-      <section className="bg-deep text-ivory">
+      <section className="bg-flame text-ink-strong">
         <div className={`${wrap} py-20`}>
-          <h2 className="!text-ivory text-3xl sm:text-4xl">The journey in one line.</h2>
-          <ol className="mt-12 grid gap-8 border-ivory/30 lg:grid-cols-7 lg:gap-4 lg:border-t lg:pt-0">
+          <h2 className="!text-ink-strong text-3xl sm:text-4xl">The journey in one line.</h2>
+          <ol className="mt-12 grid gap-8 border-ink-strong/30 lg:grid-cols-7 lg:gap-4 lg:border-t lg:pt-0">
             {journey.map((stage) => (
               <li
                 key={stage}
-                className="relative border-l-2 border-ivory/30 pl-6 lg:border-l-0 lg:pl-0 lg:pt-8"
+                className="relative border-l-2 border-ink-strong/30 pl-6 lg:border-l-0 lg:pl-0 lg:pt-8"
               >
                 <span
                   aria-hidden="true"
@@ -239,7 +241,7 @@ export default function AboutPage() {
       </section>
 
       {/* CTA */}
-      <section className="bg-mist">
+      <section className="bg-flame/15">
         <div className={`${wrap} py-20`}>
           <h2 className="max-w-2xl text-3xl sm:text-4xl">The story continues through the work.</h2>
           <p className="mt-4 max-w-[60ch] text-lg">

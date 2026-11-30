@@ -4,9 +4,9 @@ import type { ReactNode } from "react";
 type Variant = "primary" | "secondary" | "onDark";
 
 const styles: Record<Variant, string> = {
-  primary: "bg-flame text-ink-strong hover:bg-[#ff7a33]",
-  secondary: "border-2 border-deep text-deep hover:bg-deep hover:text-ivory",
-  onDark: "border-2 border-ivory text-ivory hover:bg-ivory hover:text-deep",
+  primary: "bg-deep text-ivory hover:bg-ink",
+  secondary: "border-2 border-flame text-ink-strong hover:bg-flame",
+  onDark: "bg-deep text-ivory hover:bg-ink",
 };
 
 export function ButtonLink({

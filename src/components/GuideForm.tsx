@@ -23,7 +23,7 @@ export default function GuideForm() {
 
   if (status === "done") {
     return (
-      <p className="rounded bg-mist p-6 text-deep">
+      <p className="rounded bg-flame/15 p-6 text-deep">
         Thank you. Please check your email for your copy of the guide.
       </p>
     );
@@ -55,7 +55,7 @@ export default function GuideForm() {
         </p>
       )}
       <button type="submit" disabled={status === "sending"}
-        className="rounded bg-flame px-6 py-3 font-semibold text-ink disabled:opacity-60">
+        className="rounded bg-deep px-6 py-3 font-semibold text-ivory disabled:opacity-60">
         {status === "sending" ? "SENDING..." : "SEND MY FREE GUIDE"}
       </button>
     </form>

@@ -1,6 +1,6 @@
 // Central site config. Later this moves into Sanity ("Profile" content type).
 export const site = {
-  name: "Chinenye Gift",
+  name: "Chinenye Gift Ekene",
   fullName: "Chinenye Gift Ekene Chukwuocha",
   tagline: "Building People. Strengthening Businesses. Creating Opportunities.",
   shortBio:
@@ -18,10 +18,10 @@ export const site = {
     phCareerConnect: "https://phcareerconnectandjobfair.com",
     kenexLinkedIn: "https://www.linkedin.com/company/kenex-konsults-international/",
     kenexLinktree: "https://linktr.ee/kenexkonsultsinternational",
-    workplaceReality: "https://www.youtube.com/@workplace-realities",
+    workplaceReality: "https://www.youtube.com/@Workplace-Realities",
   },
-  // [TO SUPPLY] final email - rendered only when set
-  email: null as string | null,
+  // Shown on the Contact page and in the footer
+  email: "chinenyegift@kenexkonsultsintl.com" as string | null,
   phone: {
     display: "+234 906 835 6851",
     tel: "+2349068356851",
@@ -35,7 +35,7 @@ export const site = {
     { label: "Instagram", href: "https://www.instagram.com/hrextrordinary/" },
     {
       label: "Facebook",
-      href: "https://www.facebook.com/chinenyegift.anyanso/",
+      href: "https://www.facebook.com/chinenyegift.anyanso",
     },
     { label: "YouTube", href: "https://www.youtube.com/@chinenyegift" },
   ] as { label: string; href: string }[],

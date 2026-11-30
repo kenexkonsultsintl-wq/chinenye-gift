@@ -4,7 +4,7 @@ import GuideForm from "@/components/GuideForm";
 import { site } from "@/lib/site"; // check the export name at the top of site.ts
 
 export const metadata: Metadata = {
-  title: "Free Guide | 7 Business Structure Mistakes | Chinenye Gift",
+  title: "Free Guide | 7 Business Structure Mistakes | Chinenye Gift Ekene",
   description:
     "A practical guide to recognising common business structure mistakes and improving roles, reporting, accountability and operations.",
 };
@@ -20,7 +20,7 @@ export default function GuidePage() {
 
   return (
     <main>
-      <section className="bg-ivory px-5 py-20">
+      <section className="bg-flame/10 px-5 py-20">
         <div className="mx-auto grid max-w-[1200px] gap-12 md:grid-cols-2">
           <div>
             <h1 className="text-4xl font-bold text-deep md:text-5xl">

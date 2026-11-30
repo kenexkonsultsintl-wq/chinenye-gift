@@ -11,7 +11,7 @@ export const categories = [
 ];
 
 const field =
-  "mt-1.5 w-full rounded-xl border-2 border-deep/25 bg-white px-4 py-3 text-base text-ink focus:border-sea focus:outline-none";
+  "mt-1.5 w-full rounded-xl border-2 border-deep/25 bg-white px-4 py-3 text-base text-ink focus:border-flame focus:outline-none";
 
 export function ContactForm({ initialCategory }: { initialCategory?: string }) {
   const router = useRouter();
@@ -48,7 +48,7 @@ export function ContactForm({ initialCategory }: { initialCategory?: string }) {
             <label
               key={c.id}
               className={`block cursor-pointer rounded-2xl border-2 p-4 transition-colors ${
-                category === c.id ? "border-sea bg-mist" : "border-deep/20 hover:border-sea"
+                category === c.id ? "border-flame bg-flame/15" : "border-deep/20 hover:border-flame"
               }`}
             >
               <input
@@ -131,7 +131,7 @@ export function ContactForm({ initialCategory }: { initialCategory?: string }) {
       <button
         type="submit"
         disabled={status === "sending" || !category}
-        className="inline-flex min-h-12 items-center justify-center rounded-full bg-flame px-8 py-3 text-base font-bold text-ink-strong transition-colors hover:bg-[#ff7a33] disabled:cursor-not-allowed disabled:opacity-60"
+        className="inline-flex min-h-12 items-center justify-center rounded-full bg-deep px-8 py-3 text-base font-bold text-ivory transition-colors hover:bg-ink disabled:cursor-not-allowed disabled:opacity-60"
       >
         {status === "sending" ? "Sending…" : "Send enquiry"}
       </button>

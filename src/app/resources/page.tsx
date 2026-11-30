@@ -3,9 +3,9 @@ import { ButtonLink } from "@/components/Button";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Free Guides & Digital Resources | Chinenye Gift",
+  title: "Free Guides & Digital Resources | Chinenye Gift Ekene",
   description:
-    "Practical business, workforce and career resources from Chinenye Gift, including free guides, templates and upcoming digital toolkits.",
+    "Practical business, workforce and career resources from Chinenye Gift Ekene, including free guides, templates and upcoming digital toolkits.",
 };
 
 const wrap = "mx-auto max-w-[1200px] px-5 sm:px-8";
@@ -39,10 +39,10 @@ export default function ResourcesPage() {
       </section>
 
       {/* Free guide: "Coming soon" until the PDF and email delivery exist */}
-      <section className="bg-mist/60">
+      <section className="bg-flame/10">
         <div className={`${wrap} grid gap-8 py-16 md:grid-cols-[1.2fr_0.8fr] md:items-center`}>
           <div>
-            <p className="text-[0.95rem] font-medium text-sea">Free guide</p>
+            <p className="text-[0.95rem] font-medium text-deep">Free guide</p>
             <h2 className="mt-2 text-3xl sm:text-4xl">
               7 Business Structure Mistakes That Hold Growing Businesses Back.
             </h2>
@@ -75,19 +75,19 @@ export default function ResourcesPage() {
               className="flex items-baseline justify-between gap-4 border-t border-deep/20 py-4 text-lg text-deep"
             >
               <span className="font-medium">{x}</span>
-              <span className="text-[0.9rem] text-sea">Planned</span>
+              <span className="text-[0.9rem] text-deep">Planned</span>
             </li>
           ))}
         </ul>
       </section>
 
-      <section className="bg-deep text-ivory">
+      <section className="bg-flame text-ink-strong">
         <div className={`${wrap} py-20`}>
-          <h2 className="!text-ivory text-3xl sm:text-4xl">Choose. Learn. Apply.</h2>
+          <h2 className="!text-ink-strong text-3xl sm:text-4xl">Choose. Learn. Apply.</h2>
           <ol className="mt-10 grid gap-8 md:grid-cols-3">
             {steps.map((s, i) => (
               <li key={s} className="border-t-2 border-flame pt-4 text-lg">
-                <span className="font-display text-sm font-bold text-flame">Step {i + 1}</span>
+                <span className="font-display text-sm font-bold text-ink-strong">Step {i + 1}</span>
                 <p className="mt-1">{s}</p>
               </li>
             ))}

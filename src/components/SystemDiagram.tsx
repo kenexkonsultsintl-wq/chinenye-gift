@@ -22,8 +22,8 @@ export default function SystemDiagram() {
           <text x="180" y="26" textAnchor="middle" fontSize="18" fontWeight="700" className="fill-deep">
             Wrong system
           </text>
-          <circle cx="55" cy="150" r="16" className="fill-flame" />
-          <path d="M29 208 Q29 172 55 172 Q81 172 81 208 Z" className="fill-flame" />
+          <circle cx="55" cy="150" r="16" className="fill-deep" />
+          <path d="M29 208 Q29 172 55 172 Q81 172 81 208 Z" className="fill-deep" />
           <text x="55" y="232" textAnchor="middle" fontSize="14" className="fill-ink">Capable</text>
           <text x="55" y="250" textAnchor="middle" fontSize="14" className="fill-ink">employee</text>
           <path d="M92 180 L136 180" className="stroke-ink" strokeWidth="2" fill="none" markerEnd="url(#arrowL)" />
@@ -57,28 +57,28 @@ export default function SystemDiagram() {
           </desc>
           <defs>
             <marker id="arrowR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-              <path d="M0 0 L10 5 L0 10 z" className="fill-sea" />
+              <path d="M0 0 L10 5 L0 10 z" className="fill-flame" />
             </marker>
           </defs>
           <text x="180" y="26" textAnchor="middle" fontSize="18" fontWeight="700" className="fill-deep">
             Right system
           </text>
-          <circle cx="55" cy="150" r="16" className="fill-flame" />
-          <path d="M29 208 Q29 172 55 172 Q81 172 81 208 Z" className="fill-flame" />
+          <circle cx="55" cy="150" r="16" className="fill-deep" />
+          <path d="M29 208 Q29 172 55 172 Q81 172 81 208 Z" className="fill-deep" />
           <text x="55" y="232" textAnchor="middle" fontSize="14" className="fill-ink">Same</text>
           <text x="55" y="250" textAnchor="middle" fontSize="14" className="fill-ink">employee</text>
-          <path d="M92 180 L136 180" className="stroke-sea" strokeWidth="2" fill="none" markerEnd="url(#arrowR)" />
+          <path d="M92 180 L136 180" className="stroke-flame" strokeWidth="2" fill="none" markerEnd="url(#arrowR)" />
           {["Defined roles", "Clear reporting lines", "SOPs & documentation", "KPIs & accountability"].map(
             (label, i) => (
               <g key={label}>
                 <rect x="150" y={50 + i * 55} width="194" height="38" rx="6"
-                  strokeWidth="2" className="fill-mist stroke-sea" />
+                  strokeWidth="2" className="fill-flame/15 stroke-flame" />
                 <text x="247" y={50 + i * 55 + 24} textAnchor="middle" fontSize="14" className="fill-deep">
                   {label}
                 </text>
                 {i < 3 && (
                   <line x1="247" y1={50 + i * 55 + 38} x2="247" y2={50 + (i + 1) * 55}
-                    strokeWidth="2" className="stroke-sea" />
+                    strokeWidth="2" className="stroke-flame" />
                 )}
               </g>
             )

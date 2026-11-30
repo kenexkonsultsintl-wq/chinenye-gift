@@ -6,10 +6,12 @@ export function ArchPortrait({
   src,
   alt,
   position = "object-center",
+  arch = "#F26A21",
 }: {
   src?: string;
   alt: string;
   position?: string;
+  arch?: string;
 }) {
   return (
     <div className="relative mx-auto w-full max-w-[400px]">
@@ -23,12 +25,12 @@ export function ArchPortrait({
           className="arch-line"
           pathLength={1}
           d="M6 514 V200 A194 194 0 0 1 394 200 V514"
-          stroke="#F26A21"
+          stroke={arch}
           strokeWidth="3"
           strokeLinecap="round"
         />
       </svg>
-      <div className="relative aspect-[400/520] overflow-hidden rounded-t-full bg-mist">
+      <div className="relative aspect-[400/520] overflow-hidden rounded-t-full bg-flame/15">
         {src ? (
           <Image
             src={src}

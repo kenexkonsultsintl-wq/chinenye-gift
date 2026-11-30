@@ -9,9 +9,9 @@ const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin
 const dm = DM_Sans({ variable: "--font-dm", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Chinenye Gift | Business & Workforce Strategist",
+  title: "Chinenye Gift Ekene | Business & Workforce Strategist",
   description:
-    "Meet Chinenye Gift: business and workforce strategist, entrepreneur, recruitment consultant and business growth advisor helping people, systems and businesses grow.",
+    "Meet Chinenye Gift Ekene: business and workforce strategist, entrepreneur, recruitment consultant and business growth advisor helping people, systems and businesses grow.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

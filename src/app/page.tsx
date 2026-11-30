@@ -48,9 +48,10 @@ export default function Home() {
   return (
     <>
       {/* Hero */}
+      <div className="bg-flame/10">
       <section className={`${wrap} grid items-center gap-12 py-14 lg:grid-cols-[1.15fr_0.85fr] lg:py-20`}>
         <div>
-          <p className="text-[0.95rem] font-medium text-sea">Business, people, systems and growth</p>
+          <p className="text-[0.95rem] font-medium text-deep">Business, people, systems and growth</p>
           <h1 className="mt-4 text-[clamp(2.5rem,5.4vw,4.5rem)]">
             I build bridges between people, businesses and opportunities.
           </h1>
@@ -70,17 +71,18 @@ export default function Home() {
           </div>
           {site.flags.guideReady && (
             <p className="mt-5">
-              <Link href="/resources/business-structure-mistakes" className="font-bold text-sea underline underline-offset-4">
+              <Link href="/resources/business-structure-mistakes" className="font-bold text-deep underline decoration-flame decoration-2 underline-offset-4">
                 Get my free guide
               </Link>
             </p>
           )}
         </div>
-        <ArchPortrait src="/images/home-hero.jpg" alt="Portrait of Chinenye Gift" />
+        <ArchPortrait src="/images/home-hero.jpg" alt="Portrait of Chinenye Gift Ekene" />
       </section>
+      </div>
 
       {/* Credibility */}
-      <section className="border-y border-deep/10 bg-mist/60">
+      <section className="border-y-2 border-flame/40 bg-ivory">
         <div className={`${wrap} py-12`}>
           <h2 className="text-2xl sm:text-3xl">Rooted in experience. Built through practice.</h2>
           <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-0 lg:divide-x lg:divide-deep/15">
@@ -97,7 +99,7 @@ export default function Home() {
         <div className="mt-10 grid gap-10 md:grid-cols-3">
           {pillars.map((p, i) => (
             <div key={p.word} className={i === 1 ? "md:pt-10" : i === 2 ? "md:pt-20" : ""}>
-              <p className="font-display text-4xl font-extrabold text-sea sm:text-5xl">{p.word}</p>
+              <p className="font-display text-4xl font-extrabold text-deep sm:text-5xl">{p.word}</p>
               <p className="mt-3 max-w-[34ch]">{p.text}</p>
             </div>
           ))}
@@ -108,7 +110,7 @@ export default function Home() {
       </section>
 
       {/* Story */}
-      <section className="bg-mist/60">
+      <section className="bg-flame/10">
         <div className={`${wrap} py-20`}>
           <h2 className="max-w-2xl text-3xl sm:text-4xl">I followed the problems and built solutions.</h2>
           <ol className="mt-12 grid gap-10 border-deep/20 md:grid-cols-4 md:gap-6 md:border-t md:pt-0">
@@ -140,7 +142,7 @@ export default function Home() {
             <li key={p.name}>
               <Link
                 href={p.href}
-                className="block h-full rounded-2xl border-2 border-deep/15 bg-white/50 p-7 transition-colors hover:border-sea"
+                className="block h-full rounded-2xl border-2 border-deep/15 bg-white/50 p-7 transition-colors hover:border-flame"
               >
                 <p className="font-display text-xl font-bold text-deep">{p.name}</p>
                 <p className="mt-2">{p.text}</p>
@@ -154,15 +156,15 @@ export default function Home() {
       </section>
 
       {/* Founder belief */}
-      <section className="overflow-hidden bg-deep text-ivory">
+      <section className="overflow-hidden bg-flame text-ink-strong">
         <div className={`${wrap} py-24 text-center`}>
           <p className="font-display text-[clamp(2.75rem,9vw,7rem)] font-extrabold leading-none tracking-tight">
             I BUILD BRIDGES.
           </p>
           <svg viewBox="0 0 600 60" className="mx-auto mt-6 w-full max-w-xl" fill="none" aria-hidden="true">
-            <path d="M0 58 Q75 0 150 58 Q225 0 300 58 Q375 0 450 58 Q525 0 600 58" stroke="#F26A21" strokeWidth="3" strokeLinecap="round" />
+            <path d="M0 58 Q75 0 150 58 Q225 0 300 58 Q375 0 450 58 Q525 0 600 58" stroke="#004F4A" strokeWidth="3" strokeLinecap="round" />
           </svg>
-          <p className="mx-auto mt-6 max-w-2xl text-xl text-ivory/90">
+          <p className="mx-auto mt-6 max-w-2xl text-xl text-ink-strong">
             Between people and opportunities. Between businesses and talent. Between ideas and execution.
           </p>
           <div className="mt-8">
@@ -196,8 +198,8 @@ export default function Home() {
           <ul className="mt-8 grid gap-5 md:grid-cols-3">
             {posts.map((p) => (
               <li key={p.href}>
-                <Link href={p.href} className="block rounded-2xl border-2 border-deep/15 p-6 hover:border-sea">
-                  <span className="text-sm text-sea">{p.category}</span>
+                <Link href={p.href} className="block rounded-2xl border-2 border-deep/15 p-6 hover:border-flame">
+                  <span className="text-sm text-deep">{p.category}</span>
                   <span className="mt-1 block font-display text-lg font-bold text-deep">{p.title}</span>
                 </Link>
               </li>
@@ -210,7 +212,7 @@ export default function Home() {
       )}
 
       {/* Final CTA */}
-      <section className="bg-mist">
+      <section className="bg-flame/15">
         <div className={`${wrap} py-20`}>
           <h2 className="max-w-2xl text-3xl sm:text-5xl">Let’s build something that works.</h2>
           <p className="mt-4 max-w-[60ch] text-lg">

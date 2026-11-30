@@ -3,7 +3,7 @@ import { ButtonLink } from "@/components/Button";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Work With Chinenye Gift | Business, Workforce & Growth Advisory",
+  title: "Work With Chinenye Gift Ekene | Business, Workforce & Growth Advisory",
   description:
     "Explore advisory services in business structure, recruitment strategy, sales growth, career positioning and practical training.",
 };
@@ -129,10 +129,10 @@ export default function ExpertisePage() {
 
       {/* Services */}
       {services.map((s, i) => (
-        <section key={s.id} id={s.id} className={i % 2 === 0 ? "bg-mist/60" : ""}>
+        <section key={s.id} id={s.id} className={i % 2 === 0 ? "bg-flame/10" : ""}>
           <div className={`${wrap} grid gap-8 py-16 lg:grid-cols-[1fr_1fr] lg:gap-16 lg:py-20`}>
             <div>
-              <p className="text-[0.95rem] font-medium text-sea">{s.audience}</p>
+              <p className="text-[0.95rem] font-medium text-deep">{s.audience}</p>
               <h2 className="mt-3 text-3xl sm:text-4xl">{s.title}</h2>
               <p className="mt-5 max-w-[48ch] text-lg">{s.text}</p>
               <div className="mt-8">
@@ -163,7 +163,7 @@ export default function ExpertisePage() {
                 aria-hidden="true"
                 className="absolute -left-[7px] top-1.5 h-3 w-3 rounded-full bg-flame md:-top-[7px] md:left-0"
               />
-              <p className="font-display text-3xl font-extrabold text-sea">{s.word}</p>
+              <p className="font-display text-3xl font-extrabold text-deep">{s.word}</p>
               <p className="mt-2 max-w-[34ch]">{s.text}</p>
             </li>
           ))}
@@ -174,7 +174,7 @@ export default function ExpertisePage() {
       </section>
 
       {/* Industries */}
-      <section className="bg-mist/60">
+      <section className="bg-flame/10">
         <div className={`${wrap} py-20`}>
           <h2 className="max-w-2xl text-3xl sm:text-4xl">Experience across different business environments.</h2>
           <p className="mt-4 max-w-[62ch] text-lg">
@@ -192,18 +192,18 @@ export default function ExpertisePage() {
       </section>
 
       {/* Personal advisory vs Kenex fulfilment */}
-      <section className="bg-deep text-ivory">
+      <section className="bg-flame text-ink-strong">
         <div className={`${wrap} grid gap-8 py-20 md:grid-cols-[1.2fr_0.8fr] md:items-center`}>
           <div>
-            <h2 className="!text-ivory text-3xl sm:text-4xl">Need a team to execute the solution?</h2>
-            <p className="mt-4 max-w-[56ch] text-lg text-ivory/90">
+            <h2 className="!text-ink-strong text-3xl sm:text-4xl">Need a team to execute the solution?</h2>
+            <p className="mt-4 max-w-[56ch] text-lg text-ink-strong">
               For corporate recruitment, HR outsourcing, technical manpower supply or other Kenex-delivered services,
               you may also engage the Kenex team directly.
             </p>
           </div>
           <div className="flex flex-wrap gap-4 md:justify-end">
             <ButtonLink href={site.links.kenex} external>Visit Kenex</ButtonLink>
-            <ButtonLink href="/book" variant="onDark">Book with Chinenye</ButtonLink>
+            <ButtonLink href="/book" variant="onDark">Book with Chinenye Gift Ekene</ButtonLink>
           </div>
         </div>
       </section>

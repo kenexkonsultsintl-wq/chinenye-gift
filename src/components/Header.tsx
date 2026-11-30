@@ -16,14 +16,14 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-deep/10 bg-ivory/95 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b-4 border-flame bg-ivory/95 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-[1200px] items-center justify-between px-5 sm:px-8">
         <Link
           href="/"
           onClick={() => setOpen(false)}
-          className="font-display text-xl font-extrabold tracking-tight text-deep"
+          className="font-display text-base font-extrabold tracking-tight text-deep sm:text-xl"
         >
-          CHINENYE GIFT
+          CHINENYE GIFT EKENE
         </Link>
 
         <nav aria-label="Main" className="hidden items-center gap-7 lg:flex">
@@ -31,7 +31,7 @@ export function Header() {
             <Link
               key={item.href}
               href={item.href}
-              className="text-[0.95rem] font-medium text-ink hover:text-sea"
+              className="text-[0.95rem] font-medium text-ink hover:text-deep hover:underline hover:decoration-flame hover:decoration-2 hover:underline-offset-4"
             >
               {item.label}
             </Link>

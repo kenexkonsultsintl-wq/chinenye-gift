@@ -3,9 +3,9 @@ import { ButtonLink } from "@/components/Button";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Book a Consultation | Chinenye Gift",
+  title: "Book a Consultation | Chinenye Gift Ekene",
   description:
-    "Book a strategy conversation with Chinenye Gift about business growth, business structure, people systems or career positioning.",
+    "Book a strategy conversation with Chinenye Gift Ekene about business growth, business structure, people systems or career positioning.",
 };
 
 const wrap = "mx-auto max-w-[1200px] px-5 sm:px-8";
@@ -43,7 +43,7 @@ export default function BookPage() {
         </p>
       </section>
 
-      <section className="bg-mist/60">
+      <section className="bg-flame/10">
         <div className={`${wrap} py-20`}>
           <h2 className="text-3xl sm:text-4xl">Choose your conversation.</h2>
           <ul className="mt-10 border-t-2 border-deep/25">
@@ -69,7 +69,7 @@ export default function BookPage() {
             <li key={s} className="border-t-2 border-flame pt-4 text-lg">{s}</li>
           ))}
         </ol>
-        <div className="mt-12 max-w-[62ch] border-l-4 border-sea pl-5">
+        <div className="mt-12 max-w-[62ch] border-l-4 border-flame pl-5">
           <p className="font-display text-lg font-bold text-deep">A note about scope.</p>
           <p className="mt-1">
             Consultations are advisory conversations. Any additional research, documentation, implementation,
@@ -77,7 +77,7 @@ export default function BookPage() {
           </p>
           {site.flags.legalReady && (
             <p className="mt-3">
-              <a href="/terms" className="font-bold text-sea underline underline-offset-4">View terms</a>
+              <a href="/terms" className="font-bold text-deep underline decoration-flame decoration-2 underline-offset-4">View terms</a>
             </p>
           )}
         </div>

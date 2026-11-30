@@ -1,18 +1,19 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { ArchPortrait } from "@/components/ArchPortrait";
+import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Insights & Speaking | Chinenye Gift",
+  title: "Insights & Speaking | Chinenye Gift Ekene",
   description:
-    "Explore Chinenye Gift's perspectives on business structure, recruitment, workforce development, employability and entrepreneurship.",
+    "Explore Chinenye Gift Ekene's perspectives on business structure, recruitment, workforce development, employability and entrepreneurship.",
 };
 
 // No articles exist yet. Replace with Sanity data when the CMS is connected.
 const articles: { slug: string; title: string; category: string; date: string }[] = [];
 
-// Set to the verified channel link when supplied. Empty keeps the section hidden.
-const workplaceRealityUrl = "";
+// Verified Workplace Reality channel link (set in src/lib/site.ts)
+const workplaceRealityUrl = site.links.workplaceReality;
 
 const collections: [string, string][] = [
   ["Entrepreneurship", "What it really takes to build beyond the founder."],
@@ -35,9 +36,9 @@ const topics = [
 
 export default function InsightsPage() {
   return (
-    <main>
+    <>
       {/* Hero */}
-      <section className="bg-ivory px-5 py-20">
+      <section className="bg-flame/10 px-5 py-20">
         <div className="mx-auto grid max-w-[1200px] items-center gap-12 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <h1 className="max-w-3xl text-4xl font-bold text-deep md:text-5xl">
@@ -50,7 +51,7 @@ export default function InsightsPage() {
           </div>
           <ArchPortrait
             src="/images/insights-hero.jpg"
-            alt="Chinenye Gift, full-length portrait"
+            alt="Chinenye Gift Ekene, full-length portrait"
             position="object-top"
           />
         </div>
@@ -72,7 +73,7 @@ export default function InsightsPage() {
         </div>
         {articles.length > 0 && (
           <div className="mx-auto mt-8 max-w-[1200px]">
-            <Link href="#articles" className="inline-block rounded bg-flame px-6 py-3 font-semibold text-ink">
+            <Link href="#articles" className="inline-block rounded bg-deep px-6 py-3 font-semibold text-ivory">
               READ ALL ARTICLES
             </Link>
           </div>
@@ -81,13 +82,13 @@ export default function InsightsPage() {
 
       {/* Articles: only rendered when published content exists */}
       {articles.length > 0 && (
-        <section id="articles" className="bg-mist px-5 py-16">
+        <section id="articles" className="bg-flame/15 px-5 py-16">
           <div className="mx-auto max-w-[1200px]">
             <h2 className="text-3xl font-bold text-deep">Latest articles</h2>
             <ul className="mt-8 grid gap-6 md:grid-cols-3">
               {articles.map((a) => (
                 <li key={a.slug} className="rounded bg-white p-6">
-                  <p className="text-sm font-semibold text-sea">{a.category}</p>
+                  <p className="text-sm font-semibold text-deep">{a.category}</p>
                   <h3 className="mt-2 text-xl font-bold text-deep">
                     <Link href={`/insights/${a.slug}`}>{a.title}</Link>
                   </h3>
@@ -100,7 +101,7 @@ export default function InsightsPage() {
       )}
 
       {/* Speaking intro */}
-      <section id="speaking" className="bg-deep px-5 py-20 text-white">
+      <section id="speaking" className="bg-flame px-5 py-20 text-ink-strong">
         <div className="mx-auto grid max-w-[1200px] items-center gap-12 lg:grid-cols-[1.3fr_0.7fr]">
           <div>
             <h2 className="text-3xl font-bold md:text-4xl">Invite me into the conversation.</h2>
@@ -111,13 +112,13 @@ export default function InsightsPage() {
             </p>
             <Link
               href="/contact?subject=speaking"
-              className="mt-8 inline-block rounded bg-flame px-6 py-3 font-semibold text-ink"
+              className="mt-8 inline-block rounded bg-deep px-6 py-3 font-semibold text-ivory"
             >
               INVITE ME TO SPEAK
             </Link>
           </div>
           <div className="mx-auto w-full max-w-[300px]">
-            <ArchPortrait src="/images/speaking.jpg" alt="Portrait of Chinenye Gift" />
+            <ArchPortrait src="/images/speaking.jpg" alt="Portrait of Chinenye Gift Ekene" arch="#004F4A" />
           </div>
         </div>
       </section>
@@ -136,7 +137,7 @@ export default function InsightsPage() {
 
       {/* Media: hidden until a verified link is supplied */}
       {workplaceRealityUrl && (
-        <section className="bg-mist px-5 py-16">
+        <section className="bg-flame/15 px-5 py-16">
           <div className="mx-auto max-w-[1200px]">
             <h2 className="text-3xl font-bold text-deep">Watch and listen.</h2>
             <p className="mt-3 max-w-2xl text-ink">
@@ -146,7 +147,7 @@ export default function InsightsPage() {
               href={workplaceRealityUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-6 inline-block rounded border-2 border-sea px-6 py-3 font-semibold text-sea"
+              className="mt-6 inline-block rounded border-2 border-flame px-6 py-3 font-semibold text-deep"
             >
               WATCH WORKPLACE REALITY
             </a>
@@ -163,12 +164,12 @@ export default function InsightsPage() {
           </p>
           <Link
             href="/contact?subject=speaking"
-            className="mt-6 inline-block rounded bg-flame px-6 py-3 font-semibold text-ink"
+            className="mt-6 inline-block rounded bg-deep px-6 py-3 font-semibold text-ivory"
           >
             SEND A SPEAKING ENQUIRY
           </Link>
         </div>
       </section>
-    </main>
+    </>
   );
 }

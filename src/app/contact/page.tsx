@@ -6,13 +6,13 @@ import { site } from "@/lib/site";
 export const instant = false;
 
 export const metadata: Metadata = {
-  title: "Contact Chinenye Gift | Advisory, Speaking & Collaboration",
+  title: "Contact Chinenye Gift Ekene | Advisory, Speaking & Collaboration",
   description:
-    "Get in touch with Chinenye Gift for business advisory, workforce strategy, speaking engagements, partnerships and professional enquiries.",
+    "Get in touch with Chinenye Gift Ekene for business advisory, workforce strategy, speaking engagements, partnerships and professional enquiries.",
 };
 
 const wrap = "mx-auto max-w-[1200px] px-5 sm:px-8";
-const linkClass = "font-bold text-flame underline underline-offset-4";
+const linkClass = "font-bold text-deep underline decoration-flame decoration-2 underline-offset-4";
 
 // Links across the site use ?subject=...; map them to the form's categories.
 const subjectMap: Record<string, string> = {
@@ -42,7 +42,7 @@ export default async function ContactPage({
           </p>
 
           <div className="mt-10 w-full max-w-[220px]">
-            <ArchPortrait src="/images/contact.jpg" alt="Portrait of Chinenye Gift" />
+            <ArchPortrait src="/images/contact.jpg" alt="Portrait of Chinenye Gift Ekene" />
           </div>
 
           <div className="mt-10 border-t-2 border-flame/40 pt-6">

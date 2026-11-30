@@ -4,7 +4,7 @@ import { ButtonLink } from "@/components/Button";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Projects & Impact | Chinenye Gift",
+  title: "Projects & Impact | Chinenye Gift Ekene",
   description:
     "Explore selected initiatives and consulting work involving recruitment, workforce development, business structure and career opportunity.",
 };
@@ -55,6 +55,7 @@ const projects: {
     name: "Workplace Reality",
     role: "Workplace conversations and media",
     text: "Conversations exploring employer and employee expectations, recruitment, performance, leadership, salary, promotions, resignation, workplace culture and the future of work.",
+    href: site.links.workplaceReality,
   },
   {
     id: "business-structuring",
@@ -80,7 +81,7 @@ export default function WorkPage() {
           From workforce access and skills development to business structuring and growth strategy, my projects
           reflect a belief that lasting impact requires practical execution.
         </p>
-        <div className="relative mt-10 aspect-[4/3] overflow-hidden rounded-2xl bg-mist sm:aspect-[16/9]">
+        <div className="relative mt-10 aspect-[4/3] overflow-hidden rounded-2xl bg-flame/15 sm:aspect-[16/9]">
           <Image
             src="/images/work-hero.jpg"
             alt="A speaker addressing the audience at PH Career Connect & Job Fair"
@@ -107,7 +108,7 @@ export default function WorkPage() {
                   </div>
                 )}
                 <h2 className="text-2xl sm:text-3xl">{p.name}</h2>
-                <p className="mt-2 text-[0.95rem] font-medium text-sea">{p.role}</p>
+                <p className="mt-2 text-[0.95rem] font-medium text-deep">{p.role}</p>
               </div>
               <div>
                 <p className="max-w-[58ch] text-lg">{p.text}</p>
@@ -136,7 +137,7 @@ export default function WorkPage() {
       </section>
 
       {clients.length > 0 && (
-        <section className="bg-mist/60">
+        <section className="bg-flame/10">
           <div className={`${wrap} py-20`}>
             <h2 className="max-w-2xl text-3xl sm:text-4xl">Organisations and teams I have worked with.</h2>
             <ul className="mt-8 flex flex-wrap gap-3">
@@ -172,7 +173,7 @@ export default function WorkPage() {
       )}
 
       {testimonials.length > 0 && (
-        <section className="bg-mist/60">
+        <section className="bg-flame/10">
           <div className={`${wrap} py-20`}>
             <h2 className="text-3xl sm:text-4xl">What clients and collaborators say.</h2>
             <ul className="mt-8 grid gap-8 md:grid-cols-2">
@@ -189,10 +190,10 @@ export default function WorkPage() {
         </section>
       )}
 
-      <section className="bg-deep text-ivory">
+      <section className="bg-flame text-ink-strong">
         <div className={`${wrap} py-20`}>
-          <h2 className="!text-ivory text-3xl sm:text-4xl">Have a similar challenge?</h2>
-          <p className="mt-4 max-w-[56ch] text-lg text-ivory/90">
+          <h2 className="!text-ink-strong text-3xl sm:text-4xl">Have a similar challenge?</h2>
+          <p className="mt-4 max-w-[56ch] text-lg text-ink-strong">
             Let’s discuss what your business needs and the most practical next step.
           </p>
           <div className="mt-8">
