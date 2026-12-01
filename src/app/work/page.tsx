@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { ButtonLink } from "@/components/Button";
 import { site } from "@/lib/site";
+import { GallerySection } from "@/components/GallerySection";
+
 
 export const metadata: Metadata = {
   title: "Projects & Impact | Chinenye Gift Ekene",
@@ -190,6 +192,7 @@ export default function WorkPage() {
         </section>
       )}
 
+      <GallerySection />
       <section className="bg-flame text-ink-strong">
         <div className={`${wrap} py-20`}>
           <h2 className="!text-ink-strong text-3xl sm:text-4xl">Have a similar challenge?</h2>

@@ -2,15 +2,13 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArchPortrait } from "@/components/ArchPortrait";
 import { site } from "@/lib/site";
+import { getArticles, categoryLabels, formatDate } from "@/sanity/queries";
 
 export const metadata: Metadata = {
   title: "Insights & Speaking | Chinenye Gift Ekene",
   description:
     "Explore Chinenye Gift Ekene's perspectives on business structure, recruitment, workforce development, employability and entrepreneurship.",
 };
-
-// No articles exist yet. Replace with Sanity data when the CMS is connected.
-const articles: { slug: string; title: string; category: string; date: string }[] = [];
 
 // Verified Workplace Reality channel link (set in src/lib/site.ts)
 const workplaceRealityUrl = site.links.workplaceReality;
@@ -34,7 +32,9 @@ const topics = [
   "Closing the Gap Between Talent and Opportunity",
 ];
 
-export default function InsightsPage() {
+export default async function InsightsPage() {
+  const articles = await getArticles();
+
   return (
     <>
       {/* Hero */}
@@ -87,12 +87,15 @@ export default function InsightsPage() {
             <h2 className="text-3xl font-bold text-deep">Latest articles</h2>
             <ul className="mt-8 grid gap-6 md:grid-cols-3">
               {articles.map((a) => (
-                <li key={a.slug} className="rounded bg-white p-6">
-                  <p className="text-sm font-semibold text-deep">{a.category}</p>
+                <li key={a._id} className="rounded bg-white p-6">
+                  <p className="text-sm font-semibold text-deep">
+                    {categoryLabels[a.category] ?? a.category}
+                  </p>
                   <h3 className="mt-2 text-xl font-bold text-deep">
                     <Link href={`/insights/${a.slug}`}>{a.title}</Link>
                   </h3>
-                  <p className="mt-2 text-sm text-ink">{a.date}</p>
+                  <p className="mt-2 text-ink">{a.excerpt}</p>
+                  <p className="mt-3 text-sm text-ink">{formatDate(a.publishedAt)}</p>
                 </li>
               ))}
             </ul>
