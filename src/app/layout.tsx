@@ -4,6 +4,7 @@ import { Plus_Jakarta_Sans, DM_Sans } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { HideOnStudio } from "@/components/HideOnStudio";
 
 const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin"], weight: ["700", "800"] });
 const dm = DM_Sans({ variable: "--font-dm", subsets: ["latin"] });
@@ -24,9 +25,13 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         >
           Skip to content
         </a>
-        <Header />
+        <HideOnStudio>
+          <Header />
+        </HideOnStudio>
         <main id="main" className="flex-1">{children}</main>
-        <Footer />
+        <HideOnStudio>
+          <Footer />
+        </HideOnStudio>
       </body>
     </html>
   );
