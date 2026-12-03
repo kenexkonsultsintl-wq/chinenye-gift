@@ -15,6 +15,9 @@ export const metadata: Metadata = {
   title: "Chinenye Gift Ekene | Business & Workforce Strategist",
   description:
     "Chinenye Gift Ekene is a business and workforce strategist, recruitment consultant and business growth advisor helping people, systems and businesses grow.",
+  verification: {
+    google: "aChoBuUV6LmZohWGZD4UcM2BUrPA04dng5H0yZbTjUU",
+  },
   openGraph: {
     type: "website",
     siteName: site.name,
