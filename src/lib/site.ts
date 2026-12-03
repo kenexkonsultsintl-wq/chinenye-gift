@@ -26,6 +26,9 @@ export const site = {
   links: {
     kenex: "https://www.kenexkonsultsintl.com",
     phCareerConnect: "https://phcareerconnectandjobfair.com",
+    kenexSalesAcademy: "https://kenexkonsultsintl.com/sales-academy/",
+    kenexHrAcademy: "https://kenexkonsultsintl.com/hr-academy/",
+    kentech: "https://jobs.kenexkonsultsintl.com/",
     kenexLinkedIn: "https://www.linkedin.com/company/kenex-konsults-international/",
     kenexLinktree: "https://linktr.ee/kenexkonsultsinternational",
     workplaceReality: "https://www.youtube.com/@Workplace-Realities",

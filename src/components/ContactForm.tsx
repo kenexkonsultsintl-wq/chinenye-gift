@@ -8,6 +8,7 @@ export const categories = [
   { id: "workforce", label: "Workforce & Recruitment Advisory", text: "Roles, systems and staffing strategy." },
   { id: "speaking", label: "Speaking & Training", text: "Keynotes, panels, workshops and development programmes." },
   { id: "partnerships", label: "Partnerships & Media", text: "Collaborations, interviews and strategic opportunities." },
+  { id: "career", label: "Career & Employability", text: "Career positioning, interview preparation and workplace readiness." },
 ];
 
 const field =

@@ -3,6 +3,7 @@ const labels: Record<string, string> = {
   workforce: "Workforce & Recruitment Advisory",
   speaking: "Speaking & Training",
   partnerships: "Partnerships & Media",
+  career: "Career & Employability",
 };
 
 const clean = (v: unknown, max = 4000) => (typeof v === "string" ? v.trim().slice(0, max) : "");

@@ -23,6 +23,7 @@ const subjectMap: Record<string, string> = {
   speaking: "speaking",
   training: "speaking",
   partnerships: "partnerships",
+  career: "career",
 };
 
 export default async function ContactPage({

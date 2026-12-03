@@ -41,6 +41,21 @@ const projects: {
     name: "Kenex Business School",
     role: "Practical workforce and business skills development",
     text: "Created in response to skills and readiness gaps observed through recruitment. Training covers business development, sales, professional communication, workplace skills, career readiness and related areas.",
+    href: site.links.kenexSalesAcademy,
+  },
+  {
+    id: "hr-academy",
+    name: "Kenex HR Academy",
+    role: "Learning, mentorship and HR professional development",
+    text: "The training and development arm of Kenex Konsults International, helping aspiring and practising HR professionals build practical skills and move from administration to strategy to leadership.",
+    href: site.links.kenexHrAcademy,
+  },
+  {
+    id: "kentech",
+    name: "Kentech",
+    role: "Kenex online recruitment platform",
+    text: "An online platform where job seekers can browse and apply for jobs, and employers can register to hire staff.",
+    href: site.links.kentech,
   },
   {
     id: "ph-career-connect",
