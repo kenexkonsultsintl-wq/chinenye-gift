@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { ButtonLink } from "@/components/Button";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Work With Chinenye Gift Ekene | Business, Workforce & Growth Advisory",
+export const metadata: Metadata = pageMetadata({
+  title: "Work With Chinenye Gift Ekene | Advisory Services",
   description:
     "Explore advisory services in business structure, recruitment strategy, sales growth, career positioning and practical training.",
-};
+  path: "/expertise",
+});
 
 const wrap = "mx-auto max-w-[1200px] px-5 sm:px-8";
 

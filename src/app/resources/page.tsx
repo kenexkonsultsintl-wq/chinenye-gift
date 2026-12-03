@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { ButtonLink } from "@/components/Button";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Free Guides & Digital Resources | Chinenye Gift Ekene",
+export const metadata: Metadata = pageMetadata({
+  title: "Free Guides & Resources | Chinenye Gift Ekene",
   description:
     "Practical business, workforce and career resources from Chinenye Gift Ekene, including free guides, templates and upcoming digital toolkits.",
-};
+  path: "/resources",
+});
 
 const wrap = "mx-auto max-w-[1200px] px-5 sm:px-8";
 

@@ -1,5 +1,15 @@
 // Central site config. Later this moves into Sanity ("Profile" content type).
 export const site = {
+  // Change this one line when the personal domain (chinenyegift.com) goes live
+  url: "https://chinenyegift.kenexkonsultsintl.com",
+  // Replace with a clean portrait-based 1200x630 image once Chinenye sends watermark-free photos
+  ogImage: {
+    url: "/images/og-card.jpg",
+    width: 1200,
+    height: 630,
+    alt: "Chinenye Gift Ekene, Business & Workforce Strategist",
+  },
+  jobTitle: "Business & Workforce Strategist",
   name: "Chinenye Gift Ekene",
   fullName: "Chinenye Gift Ekene Chukwuocha",
   tagline: "Building People. Strengthening Businesses. Creating Opportunities.",

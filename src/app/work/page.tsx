@@ -1,15 +1,17 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import { ButtonLink } from "@/components/Button";
 import { site } from "@/lib/site";
 import { GallerySection } from "@/components/GallerySection";
 
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Projects & Impact | Chinenye Gift Ekene",
   description:
     "Explore selected initiatives and consulting work involving recruitment, workforce development, business structure and career opportunity.",
-};
+  path: "/work",
+});
 
 const wrap = "mx-auto max-w-[1200px] px-5 sm:px-8";
 

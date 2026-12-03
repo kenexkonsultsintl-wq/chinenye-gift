@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import type { ReactNode } from "react";
 import Image from "next/image";
 import { ArchPortrait } from "@/components/ArchPortrait";
@@ -6,11 +7,12 @@ import { ButtonLink } from "@/components/Button";
 import { site } from "@/lib/site";
 import SystemDiagram from "@/components/SystemDiagram";
 
-export const metadata: Metadata = {
-  title: "About Chinenye Gift Ekene | Founder Story & Professional Journey",
+export const metadata: Metadata = pageMetadata({
+  title: "About Chinenye Gift Ekene | Founder Story & Journey",
   description:
     "Explore the journey of Chinenye Gift Ekene Chukwuocha, from sales and business development to recruitment, workforce strategy and business growth.",
-};
+  path: "/about",
+});
 
 const wrap = "mx-auto max-w-[1200px] px-5 sm:px-8";
 

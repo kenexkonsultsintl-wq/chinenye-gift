@@ -1,15 +1,17 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { ArchPortrait } from "@/components/ArchPortrait";
 import { ContactForm } from "@/components/ContactForm";
 import { site } from "@/lib/site";
 export const instant = false;
 
-export const metadata: Metadata = {
-  title: "Contact Chinenye Gift Ekene | Advisory, Speaking & Collaboration",
+export const metadata: Metadata = pageMetadata({
+  title: "Contact Chinenye Gift Ekene | Advisory & Speaking",
   description:
     "Get in touch with Chinenye Gift Ekene for business advisory, workforce strategy, speaking engagements, partnerships and professional enquiries.",
-};
+  path: "/contact",
+});
 
 const wrap = "mx-auto max-w-[1200px] px-5 sm:px-8";
 const linkClass = "font-bold text-deep underline decoration-flame decoration-2 underline-offset-4";

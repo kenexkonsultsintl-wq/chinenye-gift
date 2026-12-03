@@ -1,14 +1,16 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { ArchPortrait } from "@/components/ArchPortrait";
 import { site } from "@/lib/site";
 import { getArticles, categoryLabels, formatDate } from "@/sanity/queries";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Insights & Speaking | Chinenye Gift Ekene",
   description:
     "Explore Chinenye Gift Ekene's perspectives on business structure, recruitment, workforce development, employability and entrepreneurship.",
-};
+  path: "/insights",
+});
 
 // Verified Workplace Reality channel link (set in src/lib/site.ts)
 const workplaceRealityUrl = site.links.workplaceReality;

@@ -1,7 +1,17 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArchPortrait } from "@/components/ArchPortrait";
 import { ButtonLink } from "@/components/Button";
+import { PersonJsonLd } from "@/components/PersonJsonLd";
+import { pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
+
+export const metadata: Metadata = pageMetadata({
+  title: "Chinenye Gift Ekene | Business & Workforce Strategist",
+  description:
+    "Chinenye Gift Ekene is a business and workforce strategist, recruitment consultant and business growth advisor helping people, systems and businesses grow.",
+  path: "/",
+});
 
 const wrap = "mx-auto max-w-[1200px] px-5 sm:px-8";
 
@@ -47,6 +57,7 @@ const posts: { title: string; href: string; category: string }[] = [];
 export default function Home() {
   return (
     <>
+      <PersonJsonLd />
       {/* Hero */}
       <div className="bg-flame/10">
       <section className={`${wrap} grid items-center gap-12 py-14 lg:grid-cols-[1.15fr_0.85fr] lg:py-20`}>

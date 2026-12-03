@@ -1,13 +1,15 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import GuideForm from "@/components/GuideForm";
 import { site } from "@/lib/site"; // check the export name at the top of site.ts
 
-export const metadata: Metadata = {
-  title: "Free Guide | 7 Business Structure Mistakes | Chinenye Gift Ekene",
+export const metadata: Metadata = pageMetadata({
+  title: "7 Business Structure Mistakes | Chinenye Gift Ekene",
   description:
     "A practical guide to recognising common business structure mistakes and improving roles, reporting, accountability and operations.",
-};
+  path: "/resources/business-structure-mistakes",
+});
 
 const learn = [
   "How unclear job roles affect execution.",

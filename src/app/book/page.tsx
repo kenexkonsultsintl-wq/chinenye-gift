@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { ButtonLink } from "@/components/Button";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Book a Consultation | Chinenye Gift Ekene",
   description:
     "Book a strategy conversation with Chinenye Gift Ekene about business growth, business structure, people systems or career positioning.",
-};
+  path: "/book",
+});
 
 const wrap = "mx-auto max-w-[1200px] px-5 sm:px-8";
 

@@ -9,6 +9,7 @@ export type ArticleSummary = {
   category: string;
   excerpt: string;
   publishedAt: string;
+  updatedAt: string;
   coverUrl: string | null;
   coverAlt: string | null;
 };
@@ -51,6 +52,7 @@ const articleFields = `
   category,
   excerpt,
   publishedAt,
+  "updatedAt": _updatedAt,
   "coverUrl": coverImage.asset->url,
   "coverAlt": coverImage.alt
 `;

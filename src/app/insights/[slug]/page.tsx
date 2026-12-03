@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PortableText, type PortableTextComponents } from "@portabletext/react";
 import { ButtonLink } from "@/components/Button";
+import { pageMetadata } from "@/lib/seo";
+import { site } from "@/lib/site";
 import { categoryLabels, formatDate, getArticle, getArticleSlugs } from "@/sanity/queries";
 
 const PLACEHOLDER = "__placeholder__";
@@ -22,10 +24,20 @@ export async function generateMetadata({
   if (slug === PLACEHOLDER) return { title: "Article not found" };
   const article = await getArticle(slug);
   if (!article) return { title: "Article not found" };
-  return {
-    title: article.seoTitle ?? `${article.title} | Chinenye Gift Ekene`,
+  return pageMetadata({
+    title: article.seoTitle ?? `${article.title} | ${site.name}`,
     description: article.seoDescription ?? article.excerpt,
-  };
+    path: `/insights/${slug}`,
+    image: article.coverUrl
+      ? {
+          url: `${article.coverUrl}?w=1200&h=630&fit=crop&auto=format`,
+          width: 1200,
+          height: 630,
+          alt: article.coverAlt ?? article.title,
+        }
+      : undefined,
+    article: { publishedTime: article.publishedAt, modifiedTime: article.updatedAt },
+  });
 }
 
 const components: PortableTextComponents = {

@@ -5,14 +5,23 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { HideOnStudio } from "@/components/HideOnStudio";
+import { site } from "@/lib/site";
 
 const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin"], weight: ["700", "800"] });
 const dm = DM_Sans({ variable: "--font-dm", subsets: ["latin"] });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
   title: "Chinenye Gift Ekene | Business & Workforce Strategist",
   description:
-    "Meet Chinenye Gift Ekene: business and workforce strategist, entrepreneur, recruitment consultant and business growth advisor helping people, systems and businesses grow.",
+    "Chinenye Gift Ekene is a business and workforce strategist, recruitment consultant and business growth advisor helping people, systems and businesses grow.",
+  openGraph: {
+    type: "website",
+    siteName: site.name,
+    locale: "en_NG",
+    images: [site.ogImage],
+  },
+  twitter: { card: "summary_large_image", images: [site.ogImage.url] },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
